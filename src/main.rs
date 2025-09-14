@@ -1,8 +1,8 @@
-use winapi::um::winuser::{SendMessageW, HWND_BROADCAST, WM_SYSCOMMAND, SC_MONITORPOWER};
+use winapi::um::winuser::{PostMessageW, HWND_BROADCAST, WM_SYSCOMMAND, SC_MONITORPOWER};
 
 fn main() {
     unsafe {
-        SendMessageW(
+        PostMessageW(
             HWND_BROADCAST,
             WM_SYSCOMMAND,
             SC_MONITORPOWER,
